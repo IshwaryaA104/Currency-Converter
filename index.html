@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Convert currencies with the latest available exchange rates.">
+<title>RateWise | Currency Converter</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar"><a class="brand" href="#"><span class="brand-mark">↗</span> RateWise</a><nav><a class="active" href="#">Converter</a><a href="#how-it-works">About</a></nav><span class="live-pill"><i></i> Live rates</span></header>
+<main>
+<section class="hero"><div class="eyebrow">SMARTER CURRENCY CONVERSIONS</div><h1>Money moves.<br><span>Know the rate.</span></h1><p>Convert currencies in seconds with the latest available exchange rates from around the world.</p></section>
+<section class="converter-card">
+<div class="card-head"><div><span class="small-label">CURRENCY CONVERTER</span><h2>Make your conversion</h2></div><div class="secure-icon">◎</div></div>
+<div class="field-label">YOU SEND</div>
+<div class="currency-field"><input id="amount" type="number" min="0" step="any" value="100" aria-label="Amount to convert"><div class="select-wrap"><span id="from-flag">🇺🇸</span><select id="from-currency" aria-label="From currency"></select></div></div>
+<button class="swap-btn" id="swap" type="button" aria-label="Swap currencies">⇅</button>
+<div class="field-label receive-label">RECIPIENT GETS</div>
+<div class="currency-field result-field"><div class="result-amount" id="result">—</div><div class="select-wrap"><span id="to-flag">🇮🇳</span><select id="to-currency" aria-label="To currency"></select></div></div>
+<div class="rate-info"><span id="rate-text">Fetching latest exchange rate…</span><span class="rate-dot">●</span></div>
+<button id="convert" class="convert-btn" type="button">Convert currency <span>→</span></button>
+<div id="status" class="status" role="status">Connecting to exchange rate service…</div>
+</section>
+<section class="features"><article><div class="feature-icon">◷</div><b>Updated rates</b><p>Uses the latest rates available from the exchange-rate provider.</p></article><article><div class="feature-icon">⇄</div><b>Easy conversion</b><p>Switch currencies and convert any positive amount instantly.</p></article><article><div class="feature-icon">◎</div><b>Simple & secure</b><p>No account or personal information is needed.</p></article></section>
+<section class="disclaimer" id="how-it-works"><b>Rate information</b><p>Rates are provided by ExchangeRate-API Open Access and are generally refreshed once every 24 hours. They are reference rates and may differ from the rates offered by banks or money-transfer services.</p><a href="https://www.exchangerate-api.com" target="_blank" rel="noopener">Rates By Exchange Rate API</a></section>
+<footer>© 2026 RateWise <span>•</span> Currency conversion made simple.</footer>
+</main><script src="script.js"></script></body></html>
